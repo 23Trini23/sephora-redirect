@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEPHORA - Wird geladen...</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: white;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        
+        .container {
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 48px;
+            letter-spacing: 8px;
+            font-weight: 300;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        
+        .loader {
+            border: 6px solid #333;
+            border-top: 6px solid #fff;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 30px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        p {
+            color: #ccc;
+            font-size: 18px;
+            font-weight: 300;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+                letter-spacing: 4px;
+            }
+            
+            .loader {
+                width: 50px;
+                height: 50px;
+            }
+            
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SEPHORA</h1>
+        <div class="loader"></div>
+        <p>Du wirst zu deinem exklusiven Angebot weitergeleitet...</p>
+    </div>
+
+    <script>
+        // Redirect nach 1.5 Sekunden
+        setTimeout(function() {
+            window.location.href = "https://sephprom.com";
+        }, 1500);
+    </script>
+</body>
+</html>
